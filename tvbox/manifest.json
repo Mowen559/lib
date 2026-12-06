@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "android": {
+    "file": "tvbox/tvbox-runtime-deps-android.jar",
+    "size": 2819937,
+    "md5": "e951e0970a0b5ad48beddaa46039a600",
+    "sha256": "d04004a70eff3b4e402049cb81ad84a9f776a45d224ebf8c27b538b420d801fb",
+    "rawUrl": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-runtime-deps-android.jar",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Mowen559/lib@main/tvbox/tvbox-runtime-deps-android.jar"
+  },
+  "tv": {
+    "file": "tvbox/tvbox-runtime-deps-android.jar",
+    "size": 2819937,
+    "md5": "e951e0970a0b5ad48beddaa46039a600",
+    "sha256": "d04004a70eff3b4e402049cb81ad84a9f776a45d224ebf8c27b538b420d801fb",
+    "rawUrl": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-runtime-deps-android.jar",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Mowen559/lib@main/tvbox/tvbox-runtime-deps-android.jar"
+  },
+  "pc": {
+    "file": "tvbox/tvbox-runtime-deps-jvm.jar",
+    "size": 4311256,
+    "md5": "593856a3c7d205dc1d4a9dedfca743de",
+    "sha256": "d54174928a60b61e8972d5e2f861bb05f65168bbc4d0b252f185471b1cbea697",
+    "rawUrl": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-runtime-deps-jvm.jar",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Mowen559/lib@main/tvbox/tvbox-runtime-deps-jvm.jar"
+  },
+  "includes": [
+    "com.github.catvod.crawler.{Spider,SpiderDebug,SpiderNull}",
+    "okhttp-4.12.0",
+    "okio-jvm-3.6.0",
+    "kotlin-stdlib-1.9.22",
+    "gson-2.10.1",
+    "fastjson-1.2.83",
+    "jsoup-1.17.2",
+    "nanohttpd-2.3.1",
+    "quickjs-android-3.2.0 (arm64-v8a & armeabi-v7a)"
+  ]
+}
