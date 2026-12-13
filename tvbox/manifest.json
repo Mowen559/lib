@@ -34,5 +34,13 @@
     "jsoup-1.17.2",
     "nanohttpd-2.3.1",
     "quickjs-android-3.2.0 (arm64-v8a & armeabi-v7a)"
-  ]
+  ],
+  "shims": {
+    "file": "tvbox/tvbox-jar-shims.jar",
+    "size": 20095,
+    "md5": "3fd8ec2b3bcc7dbf5caf24b8b84f8e73",
+    "sha256": "eb5045f6f5d359a9aa8abd7f8852882ceaebeb100970f9dcb283570c7bf1bccf",
+    "rawUrl": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-jar-shims.jar",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/Mowen559/lib@main/tvbox/tvbox-jar-shims.jar"
+  }
 }

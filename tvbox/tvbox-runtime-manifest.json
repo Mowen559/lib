@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.14",
+  "mirrors": [
+    "https://cdn.jsdelivr.net/gh/Mowen559/lib@main/tvbox",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Mowen559/lib/main/tvbox",
+    "https://mirror.ghproxy.com/https://raw.githubusercontent.com/Mowen559/lib/main/tvbox"
+  ],
+  "components": [
+    {
+      "id": "tvbox-jar-shims",
+      "name": "TVBox 中立通用 JVM 垫片包",
+      "tier": "P0",
+      "license": "MIT",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "textOnly": false,
+      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-jar-shims.jar",
+      "mirrorPath": "tvbox-jar-shims.jar",
+      "sha256": "eb5045f6f5d359a9aa8abd7f8852882ceaebeb100970f9dcb283570c7bf1bccf",
+      "requiresLegalDir": false
+    },
+    {
+      "id": "tvbox-jvm-win-x64",
+      "name": "裁剪版 JRE 17 + dex2jar 2.4 (Windows x64)",
+      "tier": "P0",
+      "license": "GPL-2.0-with-classpath-exception",
+      "platforms": [
+        "windows"
+      ],
+      "arches": [
+        "x64"
+      ],
+      "textOnly": false,
+      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-jvm-win-x64.zip",
+      "mirrorPath": "tvbox-jvm-win-x64.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "requiresLegalDir": true,
+      "legalNoticeEntry": "legal"
+    },
+    {
+      "id": "tvbox-js-libs",
+      "name": "TVBox 中立纯文本 JS 扩展库",
+      "tier": "P0",
+      "license": "MIT",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "textOnly": true,
+      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-js-libs.zip",
+      "mirrorPath": "tvbox-js-libs.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "requiresLegalDir": false
+    },
+    {
+      "id": "tvbox-unidbg-pack",
+      "name": "Unidbg 原生加固壳扩展包 (可选 P2)",
+      "tier": "P2",
+      "license": "Apache-2.0",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "textOnly": false,
+      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-unidbg-pack.zip",
+      "mirrorPath": "tvbox-unidbg-pack.zip",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "requiresLegalDir": true,
+      "legalNoticeEntry": "LICENSE"
+    }
+  ]
+}
