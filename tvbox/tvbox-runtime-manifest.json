@@ -19,7 +19,7 @@
       "textOnly": false,
       "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-jar-shims.jar",
       "mirrorPath": "tvbox-jar-shims.jar",
-      "sha256": "1479824a02f8217edb175ad63e59ab7f168f76e4e5286d26e8a6423c95d931fe",
+      "sha256": "8410686450a002249ab5d6208968e4ecca2137e9e17bfb0f878a95ea2e237a36",
       "requiresLegalDir": false
     },
     {
@@ -71,7 +71,7 @@
       "textOnly": false,
       "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-unidbg-pack.zip",
       "mirrorPath": "tvbox-unidbg-pack.zip",
-      "sha256": "7c957852fbf9a7f3ec994ab96690469ca471f919bab6df3a4aacfb784030c2c4",
+      "sha256": "0684ceb4a552dc8ce6031ca47be4b958239d21258b07d330bbfee0aa6239a5f1",
       "requiresLegalDir": true,
       "legalNoticeEntry": "LICENSE"
     }
