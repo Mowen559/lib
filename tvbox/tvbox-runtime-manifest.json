@@ -2,9 +2,8 @@
   "schemaVersion": 1,
   "version": "2026.12.14",
   "mirrors": [
-    "https://cdn.jsdelivr.net/gh/Mowen559/lib@main/tvbox",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Mowen559/lib/main/tvbox",
-    "https://mirror.ghproxy.com/https://raw.githubusercontent.com/Mowen559/lib/main/tvbox"
+    "https://gh-proxy.com/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1",
+    "https://mirror.ghproxy.com/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1"
   ],
   "components": [
     {
@@ -18,14 +17,14 @@
         "linux"
       ],
       "textOnly": false,
-      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-jar-shims.jar",
+      "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-jar-shims.jar",
       "mirrorPath": "tvbox-jar-shims.jar",
-      "sha256": "eb5045f6f5d359a9aa8abd7f8852882ceaebeb100970f9dcb283570c7bf1bccf",
+      "sha256": "9fee3db1032b346f600aad46c07719b602a2a9bafcb4bd1a7493823fc6b046c7",
       "requiresLegalDir": false
     },
     {
       "id": "tvbox-jvm-win-x64",
-      "name": "裁剪版 JRE 17 + dex2jar 2.4 (Windows x64)",
+      "name": "Temurin JRE 17 + dex2jar 2.4 (Windows x64)",
       "tier": "P0",
       "license": "GPL-2.0-with-classpath-exception",
       "platforms": [
@@ -35,9 +34,9 @@
         "x64"
       ],
       "textOnly": false,
-      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-jvm-win-x64.zip",
+      "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-jvm-win-x64.zip",
       "mirrorPath": "tvbox-jvm-win-x64.zip",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "01b75d8f7a9d0debd0c6d59e30e05e22e2ed692bc560f07cec28051c907f0407",
       "requiresLegalDir": true,
       "legalNoticeEntry": "legal"
     },
@@ -54,9 +53,9 @@
         "ios"
       ],
       "textOnly": true,
-      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-js-libs.zip",
+      "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-js-libs.zip",
       "mirrorPath": "tvbox-js-libs.zip",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "f1eef4f02d74e0124951fb148698b16e0d04bbfc0f66ce83f70c603e0c03b07b",
       "requiresLegalDir": false
     },
     {
@@ -70,7 +69,7 @@
         "linux"
       ],
       "textOnly": false,
-      "url": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-unidbg-pack.zip",
+      "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-unidbg-pack.zip",
       "mirrorPath": "tvbox-unidbg-pack.zip",
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "requiresLegalDir": true,
