@@ -3,7 +3,7 @@
   "version": "2026.12.14",
   "mirrors": [
     "https://gh-proxy.com/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1",
-    "https://mirror.ghproxy.com/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1"
+    "https://ghproxy.net/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1"
   ],
   "components": [
     {
@@ -19,7 +19,7 @@
       "textOnly": false,
       "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-jar-shims.jar",
       "mirrorPath": "tvbox-jar-shims.jar",
-      "sha256": "0381673b43b497ea32cbfbca07638de2db42987ed1f2c0bbcdbd66413895cdc9",
+      "sha256": "fd57fdc48787abba2468e6ae5430678ef45dfec93381c0f0156666bc535d7bd0",
       "requiresLegalDir": false
     },
     {
