@@ -3,7 +3,7 @@
   "version": "2026.12.14",
   "mirrors": [
     "https://gh-proxy.com/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1",
-    "https://ghproxy.net/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1"
+    "https://ghfast.top/https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1"
   ],
   "components": [
     {
@@ -60,8 +60,8 @@
     },
     {
       "id": "tvbox-unidbg-pack",
-      "name": "Unidbg 原生加固壳扩展包 (可选 P2)",
-      "tier": "P2",
+      "name": "Unidbg 原生加固壳与完整 Android 桩扩展包 (Win-box MIT + Apache-2.0)",
+      "tier": "P1",
       "license": "Apache-2.0",
       "platforms": [
         "windows",
@@ -71,7 +71,7 @@
       "textOnly": false,
       "url": "https://github.com/Mowen559/lib/releases/download/tvbox-runtime-v1/tvbox-unidbg-pack.zip",
       "mirrorPath": "tvbox-unidbg-pack.zip",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "8fca8c646360d4742f3bb3810618e01bd337b671b3c9bede5326260079c8178c",
       "requiresLegalDir": true,
       "legalNoticeEntry": "LICENSE"
     }
