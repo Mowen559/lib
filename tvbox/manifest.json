@@ -37,9 +37,9 @@
   ],
   "shims": {
     "file": "tvbox/tvbox-jar-shims.jar",
-    "size": 20095,
-    "md5": "3fd8ec2b3bcc7dbf5caf24b8b84f8e73",
-    "sha256": "eb5045f6f5d359a9aa8abd7f8852882ceaebeb100970f9dcb283570c7bf1bccf",
+    "size": 32161,
+    "md5": "431e9ea892943f9880e8b598222009af",
+    "sha256": "0381673b43b497ea32cbfbca07638de2db42987ed1f2c0bbcdbd66413895cdc9",
     "rawUrl": "https://raw.githubusercontent.com/Mowen559/lib/main/tvbox/tvbox-jar-shims.jar",
     "cdnUrl": "https://cdn.jsdelivr.net/gh/Mowen559/lib@main/tvbox/tvbox-jar-shims.jar"
   }
